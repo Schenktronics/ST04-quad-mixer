@@ -10939,7 +10939,7 @@
 		(descr "Through hole straight pin header, 2x05, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x05 2.54mm double row")
 		(property "Reference" "P1"
-			(at 6.2 -14.34 0)
+			(at 6.7 -14.34 0)
 			(layer "B.SilkS")
 			(uuid "c45adb05-3194-468e-aae4-3fcceda839f2")
 			(effects
@@ -10994,8 +10994,8 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.794 5.08)
-			(end -2.794 -2.54)
+			(start -3.29 5.21)
+			(end -3.29 -2.54)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -11004,8 +11004,8 @@
 			(uuid "5c7d93b1-83c8-4f32-8ec8-15400c5b19d5")
 		)
 		(fp_line
-			(start 5.334 5.08)
-			(end -2.794 5.08)
+			(start 5.83 5.21)
+			(end -3.29 5.21)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -11084,8 +11084,8 @@
 			(uuid "9a781fbc-393a-42b4-bfb5-92c07ba6c320")
 		)
 		(fp_line
-			(start -2.794 -7.62)
-			(end -2.794 -15.24)
+			(start -3.29 -7.62)
+			(end -3.29 -15.37)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -11104,8 +11104,8 @@
 			(uuid "9857d57e-3ee1-4a56-ab05-00a2d7b23661")
 		)
 		(fp_line
-			(start -2.794 -15.24)
-			(end 5.334 -15.24)
+			(start -3.29 -15.37)
+			(end 5.83 -15.37)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -11114,8 +11114,8 @@
 			(uuid "62156759-ccd6-40b6-a7c4-e5a54cd229a2")
 		)
 		(fp_line
-			(start 5.334 -15.24)
-			(end 5.334 5.08)
+			(start 5.83 -15.37)
+			(end 5.83 5.21)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -11124,8 +11124,8 @@
 			(uuid "69750375-eeed-4b22-91b6-03fe42ee290b")
 		)
 		(fp_line
-			(start -2.794 5.08)
-			(end 5.334 5.08)
+			(start -3.68 5.6)
+			(end 6.22 5.6)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -11134,8 +11134,8 @@
 			(uuid "a74363d5-737d-4989-89dd-e424ab643938")
 		)
 		(fp_line
-			(start 5.334 5.08)
-			(end 5.334 -15.24)
+			(start 6.22 5.6)
+			(end 6.22 -15.76)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -11144,8 +11144,8 @@
 			(uuid "ce36b3db-b2fd-47cb-8dc0-5ab231942081")
 		)
 		(fp_line
-			(start -2.794 -15.24)
-			(end -2.794 5.08)
+			(start -3.68 -15.76)
+			(end -3.68 5.6)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -11154,8 +11154,8 @@
 			(uuid "4d92e28f-7c48-4d02-b8fe-9b8c8c090775")
 		)
 		(fp_line
-			(start 5.334 -15.24)
-			(end -2.794 -15.24)
+			(start 6.22 -15.76)
+			(end -3.68 -15.76)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -11336,15 +11336,15 @@
 			(uuid "b96980f6-96da-42d7-93a7-1eb89b2e8b79")
 		)
 		(embedded_fonts no)
-		(model "/Users/nathanschenk/Products/NTSFootprints/_NTSFootprints.pretty/3D/702461004.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_IDC.3dshapes/IDC-Header_2x05_P2.54mm_Vertical.step"
 			(offset
-				(xyz 1.25 -5.1 5.8)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 90)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -13541,7 +13541,7 @@
 		(uuid "de5ea19f-6411-465b-8d19-bd308eb9c5ea")
 	)
 	(gr_text "-12V"
-		(at 113.2 114.6 0)
+		(at 113.4 114.2 0)
 		(layer "B.SilkS")
 		(uuid "f301992c-80e3-4503-b5b7-d053b4a12e75")
 		(effects
@@ -13565,7 +13565,7 @@
 		)
 	)
 	(gr_text "+12V"
-		(at 129.6 114.6 0)
+		(at 129.8 114.2 0)
 		(layer "B.SilkS")
 		(uuid "d95b743f-1d58-43d3-b5f6-8ab6ae269c1b")
 		(effects
