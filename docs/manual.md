@@ -101,7 +101,7 @@ Patch an envelope and an LFO into two channels, and send the **+** output to a V
 1. Turn your case off.
 2. Connect a 10-pin to 16-pin Eurorack power cable to the header on the back of the module. The red stripe goes to **-12 V**, marked "Red Stripe" and "-12V" on the board. At the bus board end, the red stripe also goes to -12 V, which is usually marked on the bus.
 3. Put the module in any free 6HP space.
-4. Fix it in place with two M3 rack screws. Don't overtighten them.
+4. Secure it with two M3 rack screws. Don't overtighten them.
 5. Turn the case on. With nothing plugged in, both outputs should read 0 V, whatever the knobs are set to.
 
 The module is protected against a cable plugged in backwards, but don't rely on it. Always check the red stripe before you power on.
