@@ -4,7 +4,7 @@
 
 ## Overview
 
-The Quad Mixer is a 6HP mixer with four channels. Each channel has an input jack and a knob, and the knob sets how much of that input goes into the mix, from silent up to its own level. The four channels are summed into two outputs: **+**, the mix as it came in, and **-**, the same mix, inverted.
+The Quad Mixer is a 6HP mixer with four channels. Each channel has an input jack and a knob, and the knob sets how much of that input goes into the mix, from silent up to full level. The four channels are summed into two outputs: **+**, the mix as it came in, and **-**, the same mix, inverted.
 
 An input with nothing plugged into it is silent, so only the channels you patch affect the mix.
 
@@ -47,7 +47,7 @@ Each knob sets the level its channel adds to the mix:
 |---------------|---------------|
 | Fully counterclockwise | Silent (0) |
 | Center | About x0.5: half the input |
-| Fully clockwise | About x1: the input at its own level |
+| Fully clockwise | About x1: the input at full level |
 
 Turn a channel up to add that input to the mix. Turn it fully counterclockwise to leave the input out without unplugging it.
 
