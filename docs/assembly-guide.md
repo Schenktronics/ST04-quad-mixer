@@ -53,7 +53,7 @@ The jig is a 3D-printable block that holds the four pots and six jacks square an
 Fit the power header and check for shorts first (Steps 1 and 2). Then:
 
 1. Take the nuts off the jacks.
-2. Push the pots and jacks into the front of the PCB, as in Step 3. Don't solder them yet.
+2. Insert the pots and jacks into the front of the PCB, as in Step 3. Don't solder them yet.
 3. Lower the jig over the parts, pockets down, with the end engraved "RV1" over RV1. Wiggle it until every pot and jack seats in its pocket, with the pot shafts in the round holes.
 4. Turn the whole stack over so the jig sits on the bench and the back of the PCB faces up.
 5. Solder all 38 joints, including the pots' eight large mounting-lug pads (see Step 5). The board sits 4 mm above the jig, so the plastic stays clear of the iron.
@@ -63,7 +63,7 @@ Then fit the faceplate and nuts (Step 4), and snug the nuts down. Don't overtigh
 
 ## Step 1: Fit the power header
 
-1. Push the header into its holes from the **back**. Turn it so the notch in the shroud is on the same side as the "-12V" marking. Pin 1 (the square pad) is -12 V, next to that marking. Pins 1 and 2 are -12 V, pins 9 and 10 are +12 V, and pins 3 to 8 are ground.
+1. Insert the header into its holes from the **back**. Turn it so the notch in the shroud is on the same side as the "-12V" marking. Pin 1 (the square pad) is -12 V, next to that marking. Pins 1 and 2 are -12 V, pins 9 and 10 are +12 V, and pins 3 to 8 are ground.
 2. Turn the board over and solder one pin on the front. Check that the header sits flat against the board. If it doesn't, reheat the pin and press it down.
 3. Solder the other nine pins.
 
@@ -87,8 +87,8 @@ A reading near 0 V (many meters also beep) means a short. The surface-mount side
 
 ## Step 3: Fit the pots and jacks
 
-1. Push the four pots into RV1-RV4 from the **front** of the PCB. Each pot only fits one way round: the three pins go in the row of three small holes, and the two mounting lugs go in the large holes. The lugs clip into the board and hold the pot in place.
-2. Push the six jacks in from the front. J1 to J4 are the inputs, one per channel, from the top. J5 (the **+** output) and J6 (the **-** output) are at the bottom: J6 on the left and J5 on the right, matching the "-" and "+" on the faceplate. Make sure each jack sits flat with all three legs through their holes.
+1. Insert the four pots into RV1-RV4 from the **front** of the PCB. Each pot only fits one way round: the three pins go in the row of three small holes, and the two mounting lugs go in the large holes. The lugs clip into the board and hold the pot in place.
+2. Insert the six jacks from the front. J1 to J4 are the inputs, one per channel, from the top. J5 (the **+** output) and J6 (the **-** output) are at the bottom: J6 on the left and J5 on the right, matching the "-" and "+" on the faceplate. Make sure each jack sits flat with all three legs through their holes.
 3. Don't solder anything yet.
 
 <img src="images/assembly-3-parts.svg" alt="Front of the PCB with the positions of the six jacks highlighted, and the four pots at RV1 to RV4" width="640">
