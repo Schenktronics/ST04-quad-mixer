@@ -18,7 +18,7 @@ It's an active module, so it needs ±12 V from your case's power supply.
 | Panel | 30 x 128.5 mm |
 | Depth | 20 mm |
 | Power | Up to 20 mA on +12 V, up to 20 mA on -12 V, no +5 V. 10-pin header. |
-| Protection | Reverse-power diodes and resettable fuses on both rails, and clamp diodes on each op-amp input |
+| Protection | A resettable fuse and a reverse-biased diode on each power rail, and clamp diodes on each op-amp input |
 | Jacks | 6 x 3.5 mm mono (TS): 4 inputs, 2 outputs |
 | Controls | 4 x knobs, 100 kΩ linear potentiometers, 6 mm D shaft |
 | Channel gain | 0 fully counterclockwise, x0.5 at the center, x1 fully clockwise |
@@ -104,7 +104,7 @@ Patch an envelope and an LFO into two channels, and send the **+** output to a V
 4. Secure it with two M3 rack screws. Don't overtighten them.
 5. Turn the case on. With nothing plugged in, both outputs should read 0 V, whatever the knobs are set to.
 
-The module is protected against a cable plugged in backwards, but don't rely on it. Always check the red stripe before you power on.
+Always check the red stripe before you power on. If the cable is plugged in backwards, the fuses trip, but that may not be enough to protect the chips.
 
 ## Circuit
 
@@ -112,4 +112,4 @@ The inputs are switched jacks, so an empty jack connects its input to ground. A 
 
 The four channels feed a summing amplifier (U2, a TL072) through 10 kΩ resistors. U2's first half inverts the sum, which is the **-** output, through 1 kΩ. Its second half inverts that again, giving the **+** output, through 1 kΩ. A 10 pF capacitor across each of U2's feedback resistors keeps the summing stages stable. Each rail has two 0.1 µF capacitors and a 10 µF capacitor to ground.
 
-The power input has a resettable fuse and a reverse-biased diode on each rail. If the power cable is plugged in backwards, the diodes conduct and the fuses trip, protecting the circuit. The schematic is in [hardware/mixer/4ch Mixer.kicad_sch](../hardware/mixer/4ch%20Mixer.kicad_sch) (KiCad 10).
+The power input has a resettable fuse and a reverse-biased diode on each rail. If the power cable is plugged in backwards, the diodes conduct and the fuses trip. That limits the current, but some still flows through the chips and may damage them, so don't leave a reversed cable plugged in. The schematic is in [hardware/mixer/4ch Mixer.kicad_sch](../hardware/mixer/4ch%20Mixer.kicad_sch) (KiCad 10).

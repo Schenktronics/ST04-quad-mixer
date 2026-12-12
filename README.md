@@ -15,7 +15,7 @@ A 6HP Eurorack four-channel active mixer from **Schenktronics**. Each channel ha
 - Four channels, each with a level knob from silent to x1
 - Two outputs: + (the mix) and - (the mix, inverted)
 - Empty inputs are silent, so unused channels add nothing
-- Reverse-power protection on both rails
+- A resettable fuse on each power rail
 - Kits come with the surface-mount parts already soldered and tested: 48 through-hole joints to build
 
 ## Documentation

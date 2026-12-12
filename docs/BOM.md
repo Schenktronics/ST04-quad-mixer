@@ -18,7 +18,7 @@ Kits ship with every surface-mount part below already soldered by the board hous
 | 4 | C1-C4 | Capacitor, 0.1 µF, 25 V, X7R, 0805 | AVX 08053C104KAT2A, or equivalent | Decoupling on the ±12 V rails. |
 | 2 | C5, C6 | Capacitor, 10 µF, 25 V, X5R, 0805 | Taiyo Yuden TMK212BBJ106KG-T, or equivalent | Bulk decoupling on the ±12 V rails. |
 | 2 | C7, C8 | Capacitor, 10 pF, 50 V, C0G/NP0, 0805 | Yageo CC0805JRNPO9BN100, or equivalent | Feedback capacitors on the output stage. |
-| 2 | D1, D2 | Diode, 1 A, 300 V, SMA | ON Semiconductor MRA4003T3G, or equivalent | Reverse-power protection. The cathode (stripe) end matters. |
+| 2 | D1, D2 | Diode, 1 A, 300 V, SMA | ON Semiconductor MRA4003T3G, or equivalent | Power input diodes. They conduct if the power is reversed, which trips the fuses. The cathode (stripe) end matters. |
 | 8 | D3-D10 | Diode, 1N4148, SOD-323, 75 V, 150 mA | Diodes Incorporated 1N4148WS-7-F, or equivalent | [Datasheet](https://datasheet.octopart.com/1N4148WS-7-F-Diodes-Inc.-datasheet-7284054.pdf). Input clamps. The cathode (stripe) end matters. |
 | 2 | F1, F2 | Resettable fuse (PTC), 200 mA hold, 30 V, 1206 | Bel Fuse 0ZCJ0020FF2E, or equivalent | Either way around. F1 is on +12 V, F2 on -12 V. |
 
