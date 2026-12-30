@@ -26,7 +26,7 @@ A 6HP Eurorack four-channel active mixer from **Schenktronics**. Each channel ha
 | [Assembly Guide](docs/assembly-guide.md) | Building the kit | [PDF](docs/pdf/ST-04_Quad_Mixer_Assembly_Guide.pdf) |
 | [Bill of Materials](docs/BOM.md) ([CSV](docs/BOM.csv)) | Parts and sourcing | |
 
-To match the pre-fitted parts to the BOM, open the [main PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FSchenktronics%2FST04-quad-mixer%2Fblob%2Fmain%2Fhardware%2Fmixer%2F4ch%20Mixer.kicad_pcb&view=pcb) in your browser and switch to the back of the board. The [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FSchenktronics%2FST04-quad-mixer%2Fblob%2Fmain%2Fhardware%2Fmixer%2F4ch%20Mixer.kicad_sch&view=schematic) shows how the parts connect.
+**ECAD Forge** · [ST-04 mixer PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FSchenktronics%2FST04-quad-mixer%2Fblob%2Fmain%2Fhardware%2Fmixer%2F4ch%20Mixer.kicad_pcb&view=pcb) · [Schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FSchenktronics%2FST04-quad-mixer%2Fblob%2Fmain%2Fhardware%2Fmixer%2F4ch%20Mixer.kicad_sch&view=schematic)
 
 ## Repository layout
 
